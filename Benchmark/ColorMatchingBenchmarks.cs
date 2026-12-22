@@ -5,26 +5,26 @@ using BenchmarkDotNet.Jobs;
     From the last run
 | Method        | N     | Mean        | Error     | StdDev    |
 |-------------- |------ |------------:|----------:|----------:|
-| FindAllColors | 0     |   133.64 ms |  2.254 ms |  2.108 ms |
-| FindAllColors | 1     |   750.81 ms | 10.380 ms |  9.710 ms |
-| FindAllColors | 2     |   529.10 ms | 10.528 ms | 10.811 ms |
-| FindAllColors | 4     |   323.14 ms |  6.200 ms |  6.089 ms |
-| FindAllColors | 8     |   189.37 ms |  3.391 ms |  3.172 ms |
-| FindAllColors | 16    |   110.86 ms |  1.993 ms |  1.864 ms |
-| FindAllColors | 32    |    72.78 ms |  1.387 ms |  1.542 ms |
-| FindAllColors | 64    |    57.80 ms |  0.855 ms |  0.800 ms |
-| FindAllColors | 128   |    51.92 ms |  1.035 ms |  0.968 ms |
-| FindAllColors | 256   |    53.52 ms |  1.051 ms |  0.983 ms |
-| FindAllColors | 512   |    64.28 ms |  0.775 ms |  0.725 ms |
-| FindAllColors | 1024  |    85.67 ms |  0.820 ms |  0.767 ms |
-| FindAllColors | 2048  |   171.66 ms |  1.699 ms |  1.506 ms |
-| FindAllColors | 4096  |   305.40 ms |  4.229 ms |  3.956 ms |
-| FindAllColors | 8192  |   275.24 ms |  3.330 ms |  3.114 ms |
-| FindAllColors | 16384 | 2,062.96 ms |  9.769 ms |  8.660 ms |
+| FindAllColors | 0     |   142.90 ms |  1.764 ms |  1.650 ms |
+| FindAllColors | 1     |   795.74 ms |  7.344 ms |  6.870 ms |
+| FindAllColors | 2     |   565.98 ms |  9.647 ms |  9.024 ms |
+| FindAllColors | 4     |   341.52 ms |  6.360 ms |  7.324 ms |
+| FindAllColors | 8     |   198.88 ms |  3.123 ms |  2.921 ms |
+| FindAllColors | 16    |   115.25 ms |  1.826 ms |  1.708 ms |
+| FindAllColors | 32    |    77.17 ms |  0.565 ms |  0.472 ms |
+| FindAllColors | 64    |    61.72 ms |  0.808 ms |  0.756 ms |
+| FindAllColors | 128   |    54.76 ms |  0.454 ms |  0.424 ms |
+| FindAllColors | 256   |    55.08 ms |  0.639 ms |  0.597 ms |
+| FindAllColors | 512   |    64.92 ms |  0.813 ms |  0.760 ms |
+| FindAllColors | 1024  |    86.76 ms |  0.995 ms |  0.882 ms |
+| FindAllColors | 2048  |   217.00 ms |  4.187 ms |  3.916 ms |
+| FindAllColors | 4096  |   274.59 ms |  5.052 ms |  4.725 ms |
+| FindAllColors | 8192  |   273.32 ms |  4.359 ms |  3.864 ms |
+| FindAllColors | 16384 | 2,153.77 ms | 12.355 ms | 10.317 ms |
     */
 
 //[Config(typeof(TestFlagConfig))]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 [MarkdownExporter, AsciiDocExporter, HtmlExporter, CsvExporter, RPlotExporter]
 public class ColorMatchingBenchmarks
 {
